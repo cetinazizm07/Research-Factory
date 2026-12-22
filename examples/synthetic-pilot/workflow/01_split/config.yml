@@ -1,0 +1,13 @@
+step:
+  engine: local
+
+runtime:
+  type: host
+
+provenance:
+  inputs:
+    cohort: "data/raw/cohort.tsv"
+
+script:
+  seed: 42
+  discovery_fraction: 0.6

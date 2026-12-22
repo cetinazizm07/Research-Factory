@@ -1,0 +1,14 @@
+{
+  "name": "scientific-research-factory",
+  "displayName": "Scientific Research Factory",
+  "version": "0.1.0",
+  "description": "Local-first, reproducible, human-gated, and adversarially audited scientific research workflow built natively on Workflun and Antigravity.",
+  "author": {
+    "name": "Scientific Research Factory"
+  },
+  "suggestedPrompts": [
+    "Start Stage 1 intake for a new research question: inspect data/raw read-only, check prior lab findings, and draft Workflun G01/Q01/A01 entries",
+    "Design a leakage-free experimental protocol (H01, foundation split D01, and plan P01 with Accept metrics) ready for Human Gate #1 confirmation",
+    "Run an independent, strictly read-only adversarial scientific audit on plan P01 and verify provenance, holdout isolation, and numeric citations"
+  ]
+}

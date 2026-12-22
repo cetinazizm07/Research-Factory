@@ -1,0 +1,24 @@
+# Scientific Research Factory — Project Policy Configuration (SPEC-SRF-001 Section 5.4)
+# Place at <project-root>/.agents/factory.yml so Workflun's own config.yml stays clean.
+
+factory_version: 1
+profile: "solo-local"       # solo-local | company-hpc
+lab_memory_path: "~/lab-memory"
+raw_data_dirs:
+  - "data/raw"
+  - "data/input"
+smoke_policy:
+  required_before_tier2: true
+  max_smoke_seconds: 120
+compute_targets:
+  default_tier2: "local"    # local | slurm | colab-gpu
+  colab:
+    stage1_gpu: "L4"
+    stage2_gpu: "A100"
+    auto_stop_on_exit: true
+    allow_cpu_fallback: false
+audit_policy:
+  explore_skeptic_model: "flash"
+  confirm_skeptic_model: "pro"
+  require_repro_checkout_for_confirm: true
+  zero_uncited_numbers: true

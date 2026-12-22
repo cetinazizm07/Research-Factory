@@ -1,0 +1,34 @@
+{
+  "rf-session-brief": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/session_brief.py",
+        "timeout": 10
+      }
+    ]
+  },
+  "rf-data-and-role-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./hooks/guard_raw_data.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "rf-stop-integrity-check": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/stop_verify.py",
+        "timeout": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+step:
+  engine: local
+
+runtime:
+  type: host
+
+provenance:
+  inputs:
+    discovery: "output/intermediate/01_split/discovery.tsv"
+
+script:
+  seed: 42

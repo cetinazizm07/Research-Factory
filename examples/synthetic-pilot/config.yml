@@ -1,0 +1,5 @@
+workflow:
+  log-level: info
+  engine: local
+  runtime:
+    type: host
